@@ -27,21 +27,6 @@ This repository showcases my learning journey and practical implementations of M
 - Hyperparameter Tuning
 - Cross-Validation
 
-## Repository Structure
-
-```text
-Machine-Learning/
-│
-├── Regression/
-├── Classification/
-├── Clustering/
-├── Data_Preprocessing/
-├── Feature_Engineering/
-├── Model_Evaluation/
-│
-├── requirements.txt
-└── README.md
-```
 
 ## Objective
 
